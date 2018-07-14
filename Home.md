@@ -1,1 +1,1 @@
-[screenshot](https://ibb.co/if7vp8)![](https://ibb.co/if7vp8)
+`![screenshot 1](https://ibb.co/if7vp8)`
